@@ -59,7 +59,6 @@ adguard.kantinyoyok.xyz
 adguard.kasbot.net
 adguard.kiboko.it
 adguard.lege.despagne.net
-adguard.londonwebnerd.cloud
 adguard.maison.gifino.fr
 adguard.meddy94.de
 adguard.neon0404.space
@@ -79,7 +78,6 @@ adguard1.jsanagustin.net
 adguard1.leadmon.net
 adguardhome.atakorah.com
 adl.adfilter.net
-adl01.dnscry.pt
 ads.hunga1k47.com
 adult-filter-dns.cleanbrowsing.org
 affsoft.cc
@@ -131,16 +129,15 @@ basic.bravedns.com
 basic.rethinkdns.com
 bazooki-infra.dev
 beatquantum.com
-bei01.dnscry.pt
 blackhole.myon.lu
 blank.dnsforge.de
 blitz-setup.ahadns.com
 block.abstergo.it
 blocker.thethorsens.org
+blockerads.multimediaconcept.fr
 blog.kimiblock.top
 blr01.dnscry.pt
 bluemood.me
-bne01.dnscry.pt
 bom02.dnscry.pt
 bravedns.com
 bre01.dnscry.pt
@@ -200,7 +197,6 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
-deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -353,10 +349,10 @@ dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
 dns.dremaxx.de
+dns.dyn1.de
 dns.dynx.pro
 dns.easyhns.com
 dns.eddi.net
-dns.edgeburnmedia.com
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -405,7 +401,6 @@ dns.google
 dns.google.com
 dns.grqu.de
 dns.guard.io
-dns.guardmydns.com
 dns.gutwe.in
 dns.ha-dvin.pp.ua
 dns.hahnjo.de
@@ -549,7 +544,6 @@ dns.pierzchlewicz.pl
 dns.pizzari.me
 dns.pnh.my.id
 dns.porteii.com
-dns.practicallyunhackable.com
 dns.psociety.de
 dns.pub
 dns.pumpkinvrar.com
@@ -588,7 +582,6 @@ dns.shareworx.net
 dns.shecan.ir
 dns.silen.org
 dns.silentlybren.com
-dns.simplylinux.ch
 dns.sindominio.net
 dns.skrep.eu
 dns.skrep.in
@@ -694,7 +687,6 @@ dnsbunker.org
 dnscache.e-utp.net
 dnscache0.ns71.net
 dnsdoh.art
-dnsenc.com
 dnses.alekberg.net
 dnsforfamily.com
 dnsforge.de
@@ -794,7 +786,6 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -909,7 +900,6 @@ fezgate.ovh
 fi-hel-w-f-2.nashkan.net
 filter.dns.yunzheng.space
 firefox.dns.nextdns.io
-fnt01.dnscry.pt
 fr-dns1.bancuh.com
 fr1.dnswarden.com
 fra-dns.bitdefender.net
@@ -924,19 +914,15 @@ frog.dns.qwer.pw
 fuchur.pentament.de
 fwgw.orangepipc.mywire.org
 galileo.math.unipd.it
-gdn01.dnscry.pt
 geg01.dnscry.pt
-getdnsapi.net
 google-public-dns-a.google.com
 google-public-dns-b.google.com
 goose.buckyfan.net
 greatideasforlife.lol
 grr01.dnscry.pt
 gustamadh.dynv6.net
-gva01.dnscry.pt
 gztech.me
 h.gjrick.tw
-haf01.dnscry.pt
 han01.dnscry.pt
 hard.dnsforge.de
 hel01.dnscry.pt
@@ -988,7 +974,6 @@ jax01.dnscry.pt
 jcdns.fun
 jhb01.dnscry.pt
 jkdns.me
-jkt01.dnscry.pt
 jnb01.dnscry.pt
 jnb02.dnscry.pt
 johneldenring.lol
@@ -1014,6 +999,7 @@ kr2.ooroot.com
 kracon.anycast.uncensoreddns.org
 kronos.plan9-dns.com
 krtekvpn.duckdns.org
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 las-vegas.privacy-dns.pw
 las01.dnscry.pt
@@ -1022,6 +1008,7 @@ lax01.dnscry.pt
 lax02.dnscry.pt
 ledns.eu
 lelux.fi
+lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
@@ -1031,6 +1018,7 @@ lis01.dnscry.pt
 lis02.dnscry.pt
 llk01.dnscry.pt
 loadlow.me
+local.sufly.top
 lon01.dnscry.pt
 los02.dnscry.pt
 lukscasino-542-tr.xyz
@@ -1055,12 +1043,10 @@ maqgie.xyz
 masters-of-cloud.de
 max.rethinkdns.com
 mci01.dnscry.pt
-meganerd.nl
 megumin.is.my.waifu.cz
 mel01.dnscry.pt
 mia01.dnscry.pt
 mickedi.isgood.host
-mil01.dnscry.pt
 moamao.shop
 moe01.dnscry.pt
 morbitzer.de
@@ -1072,6 +1058,7 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
+myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
@@ -1147,10 +1134,8 @@ paulo.nom.za
 pdns.faelix.net
 pdns.itxe.net
 pdx01.dnscry.pt
-ped01.dnscry.pt
 pepetio.xyz
 per.adfilter.net
-per01.dnscry.pt
 performance.gosami.xyz
 phx01.dnscry.pt
 pidoh.mapledns.net
@@ -1222,7 +1207,6 @@ rgnet-iad.anycast.censurfridns.dk
 rgnet-iad.anycast.uncensoreddns.org
 ric.openbld.net
 ricko.is
-rix01.dnscry.pt
 ro-bu.foxyfy.net
 rockwell.website
 romania.privacy-dns.pw
@@ -1268,9 +1252,6 @@ sin02.dnscry.pt
 sin03.dnscry.pt
 sink.nolo.ltd
 sitdns.com
-sjc01.dnscry.pt
-sjc02.dnscry.pt
-skg01.dnscry.pt
 sky.rethinkdns.com
 skydragoness.com
 slc01.dnscry.pt
@@ -1291,7 +1272,6 @@ switzerland.privacy-dns.pw
 syd.adfilter.net
 syd02.dnscry.pt
 takhtakh.domyah.net
-tbs01.dnscry.pt
 testaghome.meshkov.info
 testguard.meexx.de
 tia01.dnscry.pt
@@ -1311,7 +1291,6 @@ trf01.dnscry.pt
 tri-dns.net
 tributh.net
 truta.org
-tsm01.dnscry.pt
 tsr01.dnscry.pt
 ttag.dns.nomu.pw
 tuandns.duckdns.org
